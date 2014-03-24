@@ -5,7 +5,7 @@ We are the founders and developers of the Kontalk network and we currently run t
 
 ## The network ##
 
-The Kontalk network is currently made up of one server (our own), but anyone is free to link to the network.
+The list of federated servers is in the [[Servers]] page. Anyone is free to link to the network, as long as you provide a server or VPS and you have some Linux administrators skill.
 
 
 ## Why should I join your network? ##
