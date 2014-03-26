@@ -8,7 +8,7 @@ This server is owned by [Daniele Ricci](/daniele-athome) and it's funded directl
 This is where most of the updates from the server software pass before being distributed to the network. It's a VPS hosted at [DigitalOcean](https://digitalocean.com/), it's owned by the Kontalk devteam and it's funded mainly by donations.
 
 ### Halifax `kontalk.halifax.rwth-aachen.de` ###
-TODO
+This server is kindly offered by the [networking crew of the Dormitory](https://www.halifax.rwth-aachen.de/) of the Acheen university. It is managed by [Malte Möller](/mmalte).
 
 ### Astra `astra.casaricci.it` ###
 *Coming soon...*
