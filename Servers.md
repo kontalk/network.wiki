@@ -3,6 +3,7 @@ Our network is made up of several servers working together to create a distribut
 ### Prime `prime.kontalk.net` ###
 This server also hosts the legacy 2.x protocol. It's a dedicated server which will be dismissed soon after 2.x server will be shut down. It will be replaced by the **Astra** server (*coming soon*).
 This server is owned by [Daniele Ricci](/daniele-athome) and it's funded directly by him.
+*This server is currently disconnected from the network and it's entered into the dismissal period.*
 
 ### Beta `beta.kontalk.net` ###
 This is where most of the updates from the server software pass before being distributed to the network. It's a VPS hosted at [DigitalOcean](https://digitalocean.com/), it's owned by the Kontalk devteam and it's funded mainly by donations.
