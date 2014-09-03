@@ -14,5 +14,5 @@ The Kontalk network is a distributed network. It works using different servers b
 
 ## Web of Trust ##
 
-The final aim of the project is to create a network managed by a community of servers, founded by volounteers, with an automatic network management system. Of course this is not an easy task, we need contributions from all of you. Even some shared thoughts can be of great help. You can join discussions on the [kontalk-devel](https://groups.google.com/forum/#!forum/kontalk-devel) group.  
+The final aim of the project is to create a network managed by a community of servers, founded by volunteers, with an automatic network management system. Of course this is not an easy task, we need contributions from all of you. Even some shared thoughts can be of great help. You can join discussions on the [kontalk-devel](https://groups.google.com/forum/#!forum/kontalk-devel) group.  
 *We will soon draft a paper on this concepts and publish it here.*
