@@ -5,7 +5,7 @@ We are the founders and developers of the Kontalk network and we currently run o
 
 ## The network ##
 
-The list of federated servers is in the [[Servers]] page. Anyone is free to link to the network, as long as you provide a server or VPS and you have some Linux administrators skill.
+The list of federated servers is in the [[Servers]] page. Anyone is free to link to the network, as long as you provide a server or VPS and you have some Linux administration skills.
 
 
 ## Why should I join your network? ##
