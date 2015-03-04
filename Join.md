@@ -1,3 +1,3 @@
-> This page is work in progress.
+> This page is under construction.
 
 Please write to info (at) kontalk.net for more information.
