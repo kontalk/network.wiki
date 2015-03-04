@@ -10,6 +10,8 @@ The list of federated servers is in the [[Servers]] page. Anyone is free to link
 
 ## Why should I join your network? ##
 
+> **TODO** update with latest changes to network architecture
+
 The Kontalk network is a distributed network. It works using different servers but it acts like it's a big giant server. The purpose of the network is to create a unique point of access for every user in the world using the service. Creating a new network will just divide users - users in the same network can see each other. However, this will be possible using XMPP federation (not enabled yet as of now).
 
 ## Web of Trust ##
