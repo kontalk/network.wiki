@@ -2,6 +2,7 @@
 
 By joining the kontalk.net network, you will help it grow and make it self-sustainable. You will have access to:
 
+* User lookup
 * Automated load balancing
 * Account migration
 * Network broadcasts
