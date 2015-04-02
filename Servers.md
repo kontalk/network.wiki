@@ -7,7 +7,7 @@ This is where most of the updates from the server software pass before being dis
 *This server currently hosts the legacy 2.x server during the XMPP transition period.*
 
 ### Halifax `kontalk.halifax.rwth-aachen.de` ###
-This server is kindly offered by the [networking crew of the Dormitory](https://www.halifax.rwth-aachen.de/) of the Acheen university. It is managed by [Malte Möller](/mmalte).
+This server is kindly offered by the [networking crew of the Dormitory](https://www.halifax.rwth-aachen.de/) of the Aachen university. It is managed by [Malte Möller](/mmalte).
 
 ### Astra `astra.casaricci.it` ###
 This server replaced the Prime server for the web sites and the primary DNS server. It's a VPS hosted at [DigitalOcean](https://digitalocean.com/), owned by [Daniele Ricci](/daniele-athome) and funded directly by him.  
