@@ -7,6 +7,8 @@ This is where most of the updates from the server software pass before being dis
 *This server currently hosts the legacy 2.x server during the XMPP transition period.*
 
 ### Halifax `kontalk.halifax.rwth-aachen.de` ###
+> This server is currently unavailable for the XMPP version.
+
 This server is kindly offered by the [networking crew of the Dormitory](https://www.halifax.rwth-aachen.de/) of the Aachen university. It is managed by [Malte Möller](/mmalte).
 
 ### Astra `astra.casaricci.it` ###
