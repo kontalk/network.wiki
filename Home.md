@@ -1,6 +1,6 @@
 ## Who are we ##
 
-We are the founders and developers of the Kontalk network and we currently run one of servers (beta.kontalk.net). [Donations](http://www.kontalk.net/) are welcome :-)
+We are the founders and developers of the Kontalk network and we currently run one of the servers (beta.kontalk.net). [Donations](http://www.kontalk.net/) are welcome :-)
 
 
 ## The network ##
