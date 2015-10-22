@@ -4,7 +4,6 @@ Our network is made up of several servers working together to create a distribut
 [![IM Observatory](https://xmpp.net/badge.php?domain=beta.kontalk.net)](https://xmpp.net/result.php?domain=beta.kontalk.net&type=client)
 
 This is where most of the updates from the server software pass before being distributed to the network. It's a VPS hosted at [DigitalOcean](https://digitalocean.com/), it's owned by the Kontalk devteam and it's funded mainly by donations.  
-*This server currently hosts the legacy 2.x server during the XMPP transition period.*
 
 ### Halifax `kontalk.halifax.rwth-aachen.de` ###
 > This server is currently unavailable.
