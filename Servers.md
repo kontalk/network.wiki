@@ -2,6 +2,7 @@ Our network is made up of several servers working together to create a distribut
 
 ### Beta `beta.kontalk.net` ###
 [![xmpp.net score](https://xmpp.net/badge.php?domain=beta.kontalk.net)](https://xmpp.net/result.php?domain=beta.kontalk.net&type=client)
+<a href='https://xmpp.net/result.php?domain=beta.kontalk.net&amp;type=server'><img src='https://xmpp.net/badge.php?domain=beta.kontalk.net' alt='xmpp.net score' /></a>
 
 This is where most of the updates from the server software pass before being distributed to the network. It's a VPS hosted at [DigitalOcean](https://digitalocean.com/), it's owned by the Kontalk devteam and it's funded mainly by donations.  
 
