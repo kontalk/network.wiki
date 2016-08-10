@@ -23,3 +23,12 @@ Encryption keys
 Public keys are stored on the servers. Public key access is allowed to a user if the requested user has accepted the chat invitation.
 
 Private keys are stored in the client device and in the device only. You can choose to export it to a zip file that can be moved to another device for backup or import. Although the keys in the zip file are encrypted, we recommend to minimize movements through the wire at the minimum possible.
+
+Crash reporting/Analytics
+=========================
+The Google Play version of the Android app uses Fabric ([Crashlytics](https://try.crashlytics.com/terms/)+[Answers](https://answers.io/privacy)) to collect statistical data from the app usage and automatic reports of crashes. Information reported with crash reports include:
+
+* Exception stacktrace
+* App version
+* Device brand and model
+* Android version
