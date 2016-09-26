@@ -1,4 +1,4 @@
-> This page is a work in progress and it needs review.
+> This page needs review.
 
 ---
 
