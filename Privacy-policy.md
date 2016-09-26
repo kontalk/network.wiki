@@ -1,7 +1,3 @@
-> This page needs review.
-
----
-
 This is the privacy policy for the kontalk.net network (the default network clients will connect to).
 
 Phone numbers
